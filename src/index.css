@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Font variables */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", sans-serif;
+}
+
+/* Default Styles */
+body {
+  font-family: var(--font-sans);
+  background-color: #0b1120;
+  color: #94a3b8; /* slate-400 */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: white;
+}
