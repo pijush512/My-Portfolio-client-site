@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Github, Linkedin, Twitter, Facebook, Download, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import resume from '../assets/Pijush-Sarker-Resume.pdf'
+import Resume from "../assets/Pijush-Sarker-Resume.pdf"
 const Hero = () => {
   // ১. স্লাইডিং টেক্সট এর জন্য ডাটা এবং স্টেট
   const roles = ["MERN Stack Web Developer", "Web Developer", "Frontend Developer"];
@@ -106,13 +106,13 @@ const Hero = () => {
           {/* Action Buttons */}
           <motion.div variants={itemVariants} className="flex flex-wrap justify-center md:justify-start gap-5 mb-12">
             <motion.a
-              whileHover={{ 
+              whileHover={{
                 scale: 1.05,
                 boxShadow: "0px 0px 20px rgba(34, 211, 238, 0.4)"
               }}
               whileTap={{ scale: 0.95 }}
-              href={resume}
-              download="Pijush_Sarker_Resume.pdf"
+              href={Resume}
+              download="Pijush-Sarker-Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-slate-900 px-8 py-4 rounded-2xl font-black transition-colors shadow-lg shadow-cyan-500/20"
