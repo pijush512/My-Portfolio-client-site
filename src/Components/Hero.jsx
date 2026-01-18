@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Github, Linkedin, Twitter, Facebook, Download, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import resume from '../assets/Resume of Pijush .pdf'
+import resume from '../assets/Pijush-Sarker-Resume.pdf'
 const Hero = () => {
   // ১. স্লাইডিং টেক্সট এর জন্য ডাটা এবং স্টেট
   const roles = ["MERN Stack Web Developer", "Web Developer", "Frontend Developer"];
